@@ -3,7 +3,7 @@ from api_client import get_posts
 from notepad_workflow import open_notepad_via_icon, type_in_notepad, save_file, close_notepad, close_notepad_botcity
 from desktop_utils import wait, take_desktop_screenshot,  check_failsafe
 
-
+####
 def main():
     posts = get_posts(10)
     if not posts:
